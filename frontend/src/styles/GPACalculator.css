@@ -1,0 +1,213 @@
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.calc-card {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  animation: slideUp 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: -0.5px;
+}
+
+.subjects-list, .semesters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.subject-row, .semester-row {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: var(--glass);
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  border: 1px solid var(--glass-border);
+  transition: all 0.3s ease;
+}
+
+.subject-row:hover, .semester-row:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--primary);
+  transform: translateX(5px);
+}
+
+.row-num {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  min-width: 40px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.subject-row input, .semester-row input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--glass-border);
+  color: var(--text-main);
+  padding: 0.6rem;
+  outline: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.subject-row input:focus {
+  border-bottom-color: var(--primary);
+}
+
+.subject-row select {
+  background: #0f172a;
+  color: var(--text-main);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  padding: 0.6rem;
+  cursor: pointer;
+  outline: none;
+  font-weight: 500;
+}
+
+.btn-remove {
+  background: transparent;
+  color: var(--accent);
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  padding: 0 0.6rem;
+  border-radius: 50%;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-remove:hover {
+  background: rgba(244, 63, 94, 0.1);
+  transform: rotate(90deg);
+}
+
+.result-area {
+  margin-top: auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(244, 63, 94, 0.05));
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid var(--glass-border);
+}
+
+.result-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.result-value {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.accent-text {
+  background: linear-gradient(to right, #818cf8, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(129, 140, 248, 0.3));
+}
+
+.secondary-text {
+  background: linear-gradient(to right, #f43f5e, #fb923c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(244, 63, 94, 0.3));
+}
+
+.grade-scale {
+  margin-top: 2.5rem;
+  padding: 2rem;
+  animation: fadeIn 1s ease;
+}
+
+.grade-scale h3 {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.scale-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.scale-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: var(--glass);
+  border-radius: 30px;
+  border: 1px solid var(--glass-border);
+}
+
+.scale-grade {
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.scale-point {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Scrollbar styling */
+.subjects-list::-webkit-scrollbar, .semesters-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.subjects-list::-webkit-scrollbar-thumb, .semesters-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .calculator-grid {
+    grid-template-columns: 1fr;
+  }
+}

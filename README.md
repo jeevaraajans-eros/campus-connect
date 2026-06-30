@@ -1,130 +1,72 @@
 # 🎓 CampusConnect
 
-> A modern, role-based campus management platform that unifies academic services, administrative workflows, and student engagement into a single digital ecosystem.
+A role-based campus management platform that centralizes academic resources, student services, and institutional administration into a single web application.
 
-CampusConnect is a full-stack web application designed to simplify the daily operations of educational institutions. The platform provides dedicated portals for **Students**, **Faculty**, **Higher Authorities (HOD, Principal & Dean)**, and **Administrators**, ensuring that every user has access to features relevant to their role.
-
-By centralizing attendance management, academic resources, campus events, student discussions, scheduling, and institutional communication, CampusConnect eliminates fragmented systems and delivers a seamless digital campus experience.
-
----
+CampusConnect provides dedicated portals for **Students, Faculty, Higher Authorities (HOD, Principal & Dean), and Administrators**, enabling secure access to academic and administrative functionalities through role-based authentication.
 
 ## ✨ Features
 
-### 👨‍🎓 Student Portal
-- Personalized Dashboard
+### Student Portal
+- Dashboard
 - Attendance Tracking
-- Notes Hub (Semester & Subject-wise)
-- Previous Year Question Papers
+- Notes Hub
 - GPA & CGPA Calculator
-- Academic Timetable & Schedule
+- Academic Schedule
 - Community Q&A Forum
 - Event Registration
-- MealMap (Weekly Mess Menu)
-- Staff Directory
-- Achievement Showcase
+- MealMap (Mess Menu)
+- Staff Finder
 
-### 👨‍🏫 Faculty Portal
+### Faculty Portal
 - Attendance Management
-- Notes & Resource Upload
-- Student Performance Monitoring
+- Notes Upload
+- Student Performance
 - Answer Student Queries
-- Event Creation & Management
-- Department Announcements
+- Event Management
 
-### 🏛 Higher Authority Portal (HOD • Principal • Dean)
-- Institutional Dashboard
-- Department Performance Analytics
+### Higher Authority Portal
+- Department Analytics
 - Attendance Monitoring
-- Event Approval Workflow
-- Academic Reports
-- College-wide Announcements
-- Student Grievance Monitoring
+- Event Approval
+- Institution Announcements
 
-### ⚙ Administrator Portal
+### Admin Portal
 - User & Role Management
 - Department Management
-- Authentication & Access Control
 - System Configuration
-- Database Administration
 
----
+## 🛠 Tech Stack
 
-## 🛠 Technology Stack
+| Frontend | Backend | Database | Authentication |
+|----------|----------|----------|----------------|
+| React.js | Python Flask | PostgreSQL | JWT |
 
-| Layer | Technologies |
-|--------|--------------|
-| **Frontend** | React.js, Tailwind CSS, JavaScript |
-| **Backend** | Python Flask, REST APIs |
-| **Database** | PostgreSQL |
-| **Authentication** | JWT Authentication |
-| **Version Control** | Git & GitHub |
-| **Development Tools** | VS Code, Postman |
+**UI:** Tailwind CSS  
+**Tools:** Git, GitHub, VS Code, Postman
 
----
+## 🚀 Getting Started
 
-## 📌 Core Modules
+```bash
+git clone <repository-url>
+cd CampusConnect
 
-- Dashboard
-- Attendance Management
-- Notes Hub
-- Community Forum
-- Academic Scheduler
-- Event Management
-- MealMap
-- Staff Finder
-- GPA & CGPA Calculator
-- Achievement Portal
-- College Announcements
+# Frontend
+npm install
+npm run dev
 
----
-
-## 🔐 Role-Based Access
-
-The platform follows a secure Role-Based Access Control (RBAC) model.
-
-| Role | Responsibilities |
-|------|------------------|
-| **Student** | Access academic resources, attendance, events, schedules, forums, and personal dashboard |
-| **Faculty** | Upload notes, manage attendance, answer forum queries, and monitor student progress |
-| **Higher Authority** | Monitor departments, approve events, publish announcements, and review institutional analytics |
-| **Administrator** | Manage users, roles, departments, authentication, and overall system configuration |
-
----
-
-## 📂 Project Structure
-
-```
-CampusConnect
-│
-├── frontend
-│   ├── components
-│   ├── pages
-│   ├── services
-│   ├── assets
-│   └── utils
-│
-├── backend
-│   ├── app.py
-│   ├── routes
-│   ├── models
-│   ├── controllers
-│   └── config
-│
-└── README.md
+# Backend
+pip install -r requirements.txt
+python app.py
 ```
 
----
+## 👥 Team
 
-## 🚀 Vision
-
-CampusConnect aims to provide a unified digital platform that enhances academic collaboration, improves administrative efficiency, and creates a connected campus experience for students, faculty, and institutional leaders.
-
----
-
-## 👥 Development Team
-
-This project is being developed collaboratively as a college capstone project, with each team member contributing to different functional modules across the application.
+Developed collaboratively as a college capstone project.
+Team members
+- Jeevaraajan
+- Janithaa
+- Atchaya
+- Ganesan
 
 ---
-
-> **CampusConnect — Connecting Students, Faculty, and Administration through one intelligent campus platform.**
+⭐ If you found this project interesting, consider giving it a star!
